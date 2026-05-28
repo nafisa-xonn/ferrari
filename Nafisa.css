@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:black;
+}
+.navbar{
+    width:90%;
+    margin:30px auto;
+    padding:20px 35px;
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(8px);
+    position: absolute;
+    margin-top: -850px;
+    margin-left: 80px;
+}
+.div{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:white;
+    font-size:38px;
+    font-weight:bold;
+}
+
+.div-icon{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#22c55e;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:22px;
+}
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#22c55e;
+}
+.btn{
+    padding:14px 30px;
+    background:#22c55e;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:bold;
+    transition:0.3s;
+
+}
+.btn:hover{
+    background:#16a34a;
+}
+.select{
+    padding: 10px 10px;
+    border-radius: 15px;
+    background-color: rgb(41, 150, 29);
+    color: white;
+    font-size: 15px;
+}
+.h1{
+    color: white;
+    font-size: 80px;
+    position: absolute;
+    margin-top: -450px;
+    margin-left: 350px;
+    font-family: Arial,sans-serif;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+    background: #111;
+    font-family: Arial, sans-serif;
+}
+
+.search-box{
+    width: 90%;
+    margin: 50px auto;
+    background: #2c2c2c;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    gap: 15px;
+    position: absolute;
+    margin-top: -180px;
+    margin-left: 70px;
+}
+
+select,
+input{
+    flex: 1;
+    padding: 18px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+button{
+    padding: 18px 30px;
+    border: none;
+    border-radius: 12px;
+    background: green;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background: darkgreen;
+}
+.divv{}
